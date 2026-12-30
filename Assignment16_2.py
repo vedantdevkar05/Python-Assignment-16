@@ -1,0 +1,13 @@
+def CheckkNum(no):
+    if(no % 2 == 0):
+        print("Even Number")
+    else:
+        print("Odd Number")
+
+def main():
+    value = int(input("Enter number : "))
+
+    CheckkNum(value)
+
+if __name__ == "__main__":
+    main()
